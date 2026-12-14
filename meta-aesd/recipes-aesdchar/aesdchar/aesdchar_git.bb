@@ -11,7 +11,7 @@ SRC_URI = "git://github.com/YassineOABA/aeld-assignment-3-and-later.git;protocol
 
 PV = "1.0+git${SRCPV}"
 
-SRCREV = "e293b9e3471708650f21dd56c58dcb1ab73ddd8b"
+SRCREV = "b92232e46d30db2f5e61c074b686fc831b99d122"
 
 S = "${UNPACKDIR}/${BP}/aesd-char-driver"
 
