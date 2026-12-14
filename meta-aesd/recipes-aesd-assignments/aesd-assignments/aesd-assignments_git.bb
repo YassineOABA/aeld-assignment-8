@@ -8,7 +8,7 @@ SRC_URI = "git://github.com/YassineOABA/aeld-assignment-3-and-later.git;protocol
 
 PV = "1.0+git${SRCPV}"
 # TODO: set to reference a specific commit hash in your assignment repo
-SRCREV = "50e523b19cbcab5fa115df4bb55b6d2a7131f3dd"
+SRCREV = "e293b9e3471708650f21dd56c58dcb1ab73ddd8b"
 
 # TODO: Add the aesdsocket application and any other files you will install in do_install below
 # See https://github.com/openembedded/openembedded-core/blob/wrynose/meta/conf/bitbake.conf for path prefixes like ${bindir}
